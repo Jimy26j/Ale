@@ -1,8 +1,8 @@
 {
-  "Version": "406",
+  "Version": "319",
   "Usuarios": [
     {
-      "Name": "sourceus",
+      "Name": "miami",
       "Username": "j4IurLWsAg2BirC-8Vm4j48hpfacHw-J",
       "Password": "f5EYDFbsnyqjHPtMVrTXzPMdlgUKHw-J",
       "Obfs": "Mh-Lu0ddsouBe_7eSWao73MthhX9PA-J",
@@ -11,6 +11,6 @@
       "Path": "MHC9Hkihr3tS-uEv95c2DASNleNcHg-J"
     }
   ],
-  "StartTime": "",
-  "RewardedTime": ""
+  "StartTime": "600",
+  "RewardedTime": "1"
 }
